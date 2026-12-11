@@ -15,15 +15,11 @@
 
 ---
 
-<p align="center">
-<img src="Pictures/TEAPARTY.jpg" width="200" alt="Heil Phoebe!"/>
-</p>
-
 ## 🙋 About me
 
 <table>
 <tr>
-<td width="80%" valign="top">
+<td width="65%" valign="top">
 <ul>
 <li>🔭 I'm a <b>Fundamental Researcher</b> at <b>Foxconn Research Institute</b>, working on in-house LLMs: data, training, compression and deployment.</li>
 <li>🎓 M.Sc. &amp; B.Sc. in Mechanical Engineering, <b>National Taiwan University</b> (Robotics Lab), so I like models that run on real hardware.</li>
@@ -32,8 +28,8 @@
 <li>💬 Ask me about: PEFT, long-context fine-tuning, KV cache, vLLM parallelism, speech + LLM pipelines.</li>
 </ul>
 </td>
-<td width="20%" align="center" valign="middle">
-<img src="Pictures/TEAPARTY.jpg" width="350" alt="Heil Phoebe!!!"/>
+<td width="35%" align="center" valign="middle">
+<img src="Pictures/TEAPARTY.jpg" width="100%" alt="Heil Phoebe!!!"/>
 </td>
 </tr>
 </table>
