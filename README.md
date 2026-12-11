@@ -7,9 +7,12 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=A855F7&center=true&vCenter=true&width=620&lines=Fundamental+Researcher+%40+Foxconn+Research+Institute;Fine-tuning+%C2%B7+Long-context+%C2%B7+Efficient+LLM+serving;EMNLP+2025+co-author;Open+to+roles+in+Taiwan+%26+abroad+%F0%9F%8C%8F" alt="typing"/>
 </p>
 
+
+
 <p align="center">
   <a href="https://www.linkedin.com/in/tzu-heng-wu-3bba70381/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://aclanthology.org/2025.emnlp-main.1403/"><img src="https://img.shields.io/badge/EMNLP_2025-Paper-E11D48?style=for-the-badge&logo=bookstack&logoColor=white"/></a>
+  <a href="https://orcid.org/0009-0001-6914-354X"><img src="https://img.shields.io/badge/ORCID-0009--0001--6914--354X-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/NTU-M.Sc._ME-22C55E?style=for-the-badge"/>
 </p>
 
