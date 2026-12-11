@@ -8,20 +8,35 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tzu-heng-wu"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/tzu-heng-wu-3bba70381/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://aclanthology.org/2025.emnlp-main.1403/"><img src="https://img.shields.io/badge/EMNLP_2025-Paper-E11D48?style=for-the-badge&logo=bookstack&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/NTU-M.Sc._ME-22C55E?style=for-the-badge"/>
 </p>
 
 ---
 
+<p align="center">
+<img src="Pictures/TEAPARTY.jpg" width="200" alt="Heil Phoebe!"/>
+</p>
+
 ## 🙋 About me
 
-- 🔭 I'm a **Fundamental Researcher** at **Foxconn Research Institute**, working on in-house LLMs: data, training, compression and deployment.
-- 🎓 M.Sc. & B.Sc. in Mechanical Engineering, **National Taiwan University** (Robotics Lab), so I like models that run on real hardware.
-- 📝 Co-author of an **EMNLP 2025** survey on creativity in LLM-based multi-agent systems.
-- 🌏 Lived and studied in Japan (Nagoya University, JASSO scholarship). Open to opportunities abroad.
-- 💬 Ask me about: PEFT, long-context fine-tuning, KV cache, vLLM parallelism, speech + LLM pipelines.
+<table>
+<tr>
+<td width="80%" valign="top">
+<ul>
+<li>🔭 I'm a <b>Fundamental Researcher</b> at <b>Foxconn Research Institute</b>, working on in-house LLMs: data, training, compression and deployment.</li>
+<li>🎓 M.Sc. &amp; B.Sc. in Mechanical Engineering, <b>National Taiwan University</b> (Robotics Lab), so I like models that run on real hardware.</li>
+<li>📝 Co-author of an <b>EMNLP 2025</b> survey on creativity in LLM-based multi-agent systems.</li>
+<li>🌏 Lived and studied in Japan (Nagoya University, JASSO scholarship). Open to opportunities abroad.</li>
+<li>💬 Ask me about: PEFT, long-context fine-tuning, KV cache, vLLM parallelism, speech + LLM pipelines.</li>
+</ul>
+</td>
+<td width="20%" align="center" valign="middle">
+<img src="Pictures/TEAPARTY.jpg" width="350" alt="Heil Phoebe!!!"/>
+</td>
+</tr>
+</table>
 
 ## 🚀 Selected work
 
